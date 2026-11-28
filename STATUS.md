@@ -40,7 +40,7 @@ De YAML-frontmatter bovenaan is de **machine-leesbare bron** van de status; de t
 
 - **Live domein (bestemming voor de LIVE-variant):** `https://www.chunli.nl` — de huidige live-site draait nog op de bestaande WordPress-omgeving; een DNS-mutatie vindt pas plaats na een vastgelegde, goedgekeurde live-wissel
 - **Actieve LIVE-variant:** geen (pilot) — kies A, B of C bij de eerste livegang
-- **Laatste sync met Basis 0:** nog niet uitgevoerd (klantkopie net aangemaakt; vulling van Basis 0 volgt)
+- **Laatste sync met Basis 0:** Variant A gesynchroniseerd op 2026-11-28 (Ronde 2, PR met Basis 0-vulling en renderer-uitbreiding; geen live-wissel)
 
 | Laag | Stack | Status | URL / Locatie |
 | :--- | :--- | :--- | :--- |

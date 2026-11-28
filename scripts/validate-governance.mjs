@@ -78,6 +78,12 @@ const ALLOWED_HOSTS = new Set([
   'github.com',
   // Klantdomein van deze klantkopie (chunli.nl, Nancy Lee Wong) — bestemming bij een toekomstige livegang
   'chunli.nl', 'www.chunli.nl',
+  // Externe profel-/abonnementslinks uit de contactsectie van chunli.nl (echte klantcontent, geen placeholders)
+  'www.instagram.com', 'instagram.com',
+  'www.linkedin.com', 'linkedin.com',
+  'substack.com', 'laposta.nl',
+  // maps.app.goo.gl (Google Maps-route-link): ".gl" valt buiten de TLD-regex, maar de prefix "maps.app" matcht wel
+  'maps.app',
 ]);
 const RESOLVABLE = /(?:[\w-]+\.)+(?:nl|be|de|eu|io|co|dev|app|com|net|org|info|xyz)\b/g;
 const files = execSync('git ls-files', { cwd: root, encoding: 'utf8' }).split('\n').filter(Boolean);

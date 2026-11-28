@@ -7,6 +7,29 @@ Alle structurele, visuele en tekstuele wijzigingen worden eerst in `basis-0/` do
 - **Sync-checkboxsemantiek:** `[ ]` = sync/test voor die variant is nog niet uitgevoerd; `[x]` = uitgevoerd, met vermelding van het type (`bronwijziging`, `documentatie-sync`, `staging-geverifieerd`, `live-deployed`). Wie de wijziging doorvoert, vinkt af — met verwijzing naar de commit of PR waar dat vastligt.
 - Een open `[ ]`-vinkje bij een variant **blokkeert** een live-wissel naar die variant totdat de sync is uitgevoerd en afgevinkt (zie het wissel-overzicht in `STATUS.md`, stap 1).
 
+## [2026-11-28] - Ronde 2: Basis 0-vulling met chunli-content en gecoördineerde renderer-uitbreiding
+### reden
+- Vervolg op de klantkopie (Ronde 1): de pilot toont aan dat de template een echte bestaande website (chunli.nl, zes pagina's) structureel kan opnemen in Basis 0 en dat Variant A daaruit een werkende statische site bouwt. De vulling en de contract-uitbreiding zijn bewust in één gecoördineerde PR doorgevoerd: schema, validators, allowlist en renderer zijn samen uitgebreid, zodat er geen tussenstand met een rood contract ontstaat.
+
+### Toegevoegd
+- `basis-0/content/pages.json`: volledig gevuld met chunli-content (zes pagina's: home met veertien secties incl. contactblok met links, testimonials met negen citaten, masterclass, retraite, stage en disclaimer; navigatie header/footer; cta's op `mailto:`).
+- `basis-0/content/pages.schema.json`: sectietype-enum uitgebreid met `text`, `list`, `pricing` en `faq` (if/then-blokken met verplichte velden per type); nieuw optioneel veld `links` (items `{label, href}` met href-patroon `^(/|https?://|mailto:|tel:)`) voor en gerenderd in `contact-block`; `cta.href` beperkt tot `^(/|mailto:|tel:)` — externe URL's horen in `links`, niet in cta's.
+- `basis-0/tokens/tokens.json` + `tokens.css`: chunli-palet (primary `#008181`, accent `#64c6c2`, Roboto + Roboto Slab als typografie); `tokens.css` opnieuw gegenereerd met `scripts/generate-tokens-css.mjs`.
+- `scripts/validate-content.mjs`: required-map en `allowedSectionKeys` uitgebreid (`links`); links-itemvalidatie (`label` + `href`-patroon) en een `cta.href`-patrooncheck toegevoegd.
+- `scripts/validate-governance.mjs`: de externe hosts uit de echte contactlinks van chunli.nl (`www.instagram.com`, `www.linkedin.com`, `substack.com`, `laposta.nl` en de `maps.app`-prefix van de Google Maps-kortlink) zijn met toelichting op `ALLOWED_HOSTS` gezet — echte klantcontent, geen placeholders.
+- `variant-a-edge/src/allowlist.mjs` en `src/render.mjs`: nieuwe sectietypes `text`/`list`/`pricing`/`faq` (body als alinea's gesplitst op lege regels, faq als `details`/`summary` zonder client-side JS), optionele `ctaKey`-rendering voor die types, en `links` als anchors binnen `contact-block`.
+- `variant-a-edge/test/build.test.mjs`: build-smoke aangepast aan de zes chunli-pagina's; `variant-a-edge/test/server.test.mjs`: staging-authtest gebruikt de chunli-slug `/testimonials`.
+- `basis-0/content/README.md`: sectietype-tabel uitgebreid met de nieuwe types (verplichte én optionele velden) plus notities over `links`, het cta-href-patroon en body-alinea's.
+
+### Governance-check
+- Nav↔pages-invariant: elke navigatie-slug verwijst naar een bestaande pagina. De huidige live-site chunli.nl wordt niet aangeraakt; geen live-wissel (`live_variant: none`, alle varianten `STANDBY` op DNS-neutrale preview-placeholders).
+- Het klantdomein en de externe contactlink-hosts zijn bewust op de host-allowlist gezet; alle overige domeinverwijzingen blijven DNS-neutraal. Navigatie-anchors (#...) worden niet ondersteund door de nav-invariant en zijn daarom niet gebruikt (template-bevinding voor `agency-starter-4layers`).
+
+### Sync-status naar varianten
+- [x] Variant A (Edge / Astro) — renderer, allowlist en tests gesynchroniseerd met de Basis 0-uitbreiding (bronwijziging via deze PR; lokale suite groen: validate-content, tokens --check, 19 node-tests incl. build-smoke, validate-governance)
+- [ ] Variant B (WordPress)
+- [ ] Variant C (Next.js / App)
+
 ## [2026-11-28] - Klantkopie aangemaakt: chunli-pilot (Ronde 1)
 ### reden
 - Pilot op verzoek van Ben (BBs Solutions): de agency-starter-4layers-template uittesten op een echte bestaande website (chunli.nl) door Basis 0 te vullen en Variant A als statische preview te bouwen. De huidige live-site chunli.nl (bestaande WordPress) wordt niet aangeraakt; geen live-wissel (`live_variant: none`).

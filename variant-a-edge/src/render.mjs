@@ -10,6 +10,21 @@ export { escapeHtml };
 const navHtml = (items) =>
   items.map((i) => `<a href="${escapeHtml(i.slug)}">${escapeHtml(i.label)}</a>`).join('\n    ');
 
+// body is platte tekst; alinea's worden gescheiden door een lege regel (\n\n)
+const bodyHtml = (body, indent = '  ') =>
+  String(body ?? '')
+    .split(/\n{2,}/)
+    .map((s) => s.trim())
+    .filter(Boolean)
+    .map((par) => `${indent}<p>${escapeHtml(par).replace(/\n/g, '<br>')}</p>`)
+    .join('\n');
+
+// Optionele cta-rendering voor sectietypes met optioneel ctaKey (text/list/pricing/faq)
+const ctaHtml = (s, cta) => {
+  const c = s.ctaKey ? cta[s.ctaKey] : null;
+  return c ? `\n  <a class="cta" href="${escapeHtml(c.href)}">${escapeHtml(c.label)}</a>` : '';
+};
+
 const renderSection = (s, cta) => {
   switch (s.type) {
     case 'hero': {
@@ -32,10 +47,42 @@ const renderSection = (s, cta) => {
   <h1>${escapeHtml(s.heading)}</h1>
   <p>${escapeHtml(s.subheading)}</p>
 </section>`;
+    case 'text':
+      return `<section class="text">
+  <h2>${escapeHtml(s.heading)}</h2>
+${s.subheading ? `  <p class="subheading">${escapeHtml(s.subheading)}</p>\n` : ''}${bodyHtml(s.body)}${ctaHtml(s, cta)}
+</section>`;
+    case 'list':
+      return `<section class="list">
+  <h2>${escapeHtml(s.heading)}</h2>
+${bodyHtml(s.body)}
+  <ul>
+    ${(s.items ?? []).map((i) => `    <li><h3>${escapeHtml(i.title)}</h3><p>${escapeHtml(i.body)}</p></li>`).join('\n')}
+  </ul>${ctaHtml(s, cta)}
+</section>`;
+    case 'pricing':
+      return `<section class="pricing">
+  <h2>${escapeHtml(s.heading)}</h2>
+${bodyHtml(s.body)}
+  <ul class="pricing-items">
+    ${(s.items ?? []).map((i) => `    <li><h3>${escapeHtml(i.title)}</h3><p>${escapeHtml(i.body)}</p></li>`).join('\n')}
+  </ul>${ctaHtml(s, cta)}
+</section>`;
+    case 'faq':
+      return `<section class="faq">
+  <h2>${escapeHtml(s.heading)}</h2>
+${bodyHtml(s.body)}
+  <div class="faq-items">
+    ${(s.items ?? []).map((i) => `    <details><summary>${escapeHtml(i.title)}</summary>\n      <p>${escapeHtml(i.body)}</p>\n    </details>`).join('\n')}
+  </div>${ctaHtml(s, cta)}
+</section>`;
     case 'contact-block':
       return `<section class="contact-block">
   <h2>${escapeHtml(s.heading)}</h2>
-  <p>${escapeHtml(s.body)}</p>
+${bodyHtml(s.body)}${(s.links ?? []).length ? `
+  <ul class="contact-links">
+    ${(s.links ?? []).map((l) => `    <li><a href="${escapeHtml(l.href)}">${escapeHtml(l.label)}</a></li>`).join('\n')}
+  </ul>` : ''}
 </section>`;
     default:
       throw new Error(`onbekend sectietype "${s?.type}" — erweit in pages.schema.json`);

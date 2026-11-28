@@ -6,114 +6,394 @@
     "visibility": "internal",
     "render": "nooit op publieke pagina's — alleen intern/bron",
     "language": "nl",
-    "brandName": "[Klantnaam]",
-    "domain": "[live-domein]"
+    "brandName": "Chunli — Traditionele Chinese Geneeskunst (Nancy Lee Wong)",
+    "domain": "www.chunli.nl",
+    "source": "chunli.nl (live, 28-11-2026) en fase-2-bron in bbss-chunli-template (alleen-lezen)"
   },
   "navigation": {
     "header": [
       { "label": "Home", "slug": "/" },
-      { "label": "Diensten", "slug": "/diensten" },
-      { "label": "Over ons", "slug": "/over-ons" },
-      { "label": "Contact", "slug": "/contact" }
+      { "label": "Events", "slug": "/masterclass-stress-verminderen" },
+      { "label": "Retraite", "slug": "/retraite-oost-onmoet-west" },
+      { "label": "Testimonials", "slug": "/testimonials" },
+      { "label": "Stage bij Chunli", "slug": "/stage-bij-chunli" }
     ],
     "footer": [
-      { "label": "Diensten", "slug": "/diensten" },
-      { "label": "Contact", "slug": "/contact" },
-      { "label": "Privacy", "slug": "/privacy" }
+      { "label": "Events", "slug": "/masterclass-stress-verminderen" },
+      { "label": "Testimonials", "slug": "/testimonials" },
+      { "label": "Disclaimer en annulering", "slug": "/disclaimer-en-annulering" }
     ]
   },
   "cta": {
     "primary": {
-      "label": "Plan een kennismaking",
-      "href": "/contact"
+      "label": "Mail voor een kennismaking",
+      "href": "mailto:info@chunli.nl"
     },
     "secondary": {
-      "label": "Bekijk diensten",
-      "href": "/diensten"
+      "label": "Neem contact op",
+      "href": "mailto:info@chunli.nl"
     }
   },
   "pages": [
     {
       "id": "home",
       "slug": "/",
-      "title": "[Klantnaam] — Heldere oplossingen die direct werken",
-      "description": "Kernomschrijving van het aanbod, de doelgroep en het belangrijkste resultaat voor de klant.",
+      "title": "Chunli — Traditionele Chinese Geneeskunst, Nancy Lee Wong",
+      "description": "Doorbreek oude patronen. Omarm jouw heelheid. Geen pleisters plakken, maar wortels aanpakken. Voor kritische denkers die klaar zijn om écht te helen – emotioneel, mentaal en fysiek.",
       "sections": [
         {
           "type": "hero",
-          "heading": "Sterke hoofdtitel voor de klant",
-          "subheading": "Korte ondersteunende zin over wat de klant krijgt en waarom het relevant is.",
+          "heading": "Doorbreek oude patronen. Omarm jouw heelheid.",
+          "subheading": "Geen pleisters plakken, maar wortels aanpakken. Voor kritische denkers die klaar zijn om écht te helen — emotioneel, mentaal en fysiek.",
           "ctaKey": "primary"
         },
         {
-          "type": "highlights",
-          "heading": "Belangrijkste voordelen",
+          "type": "text",
+          "heading": "Verandering hoeft niet maanden te duren",
+          "body": "Ik werk al jaren met traditionele TCM en tuina. Afgelopen 3 jaar heb ik daarnaast een eigen methodiek doorontwikkeld — gericht op diepe emotionele blokkades, patronen en fysieke stressreacties. Geen pleisters plakken, maar direct naar de bron.\n\nWaar ik vroeger vaak 8 tot 10 behandelingen nodig had met acupunctuur en tuina, zie ik nu regelmatig al na één sessie een merkbare verschuiving door alleen in gesprek te gaan. Wat dat betekent, in de praktijk:\n\n– Een cliënt met een jarenlange bruggenfobie realiseerde zich na 1 sessie pas bij aankomst op haar bestemming dat ze de brug zonder angst was overgestoken.\n– Een cliënt met terugkerende nachtmerries over haar gezin sliep na 1 sessie weer rustig door.\n– Cliënten met chronische angst- of paniekaanvallen gaan na 1 sessie met een veiliger gevoel naar bed.\n– Cliënten die zich niet gezien, gehoord, gewaardeerd voelen, voelen zich na 1 sessie meer in hun eigen kracht staan en voelen die belastende emoties niet meer.\n\nIntroductie-Doorbraaksessies: ik lanceer deze methodiek nu officieel, los van mijn reguliere massages, in mijn praktijk of via online sessie. Tarief: € 250,- (1 sessie max 2 uur) (niet vergoed).\n\nVeel mensen boeken al na één sessie resultaat. Dat is geen garantie, het hangt af van jou. Ben je bereid om te kijken naar wat er werkelijk speelt, zowel fysiek als emotioneel, en daar iets mee te doen? Dan kan ik je helpen. Zo niet, dan ben ik niet de juiste therapeut voor jou.\n\nLoop je al langer rond met een specifieke angst, paniek of vastzittende spanning? Mail me via info@chunli.nl of bel 06-27395945."
+        },
+        {
+          "type": "list",
+          "heading": "Is deze plek voor jou?",
+          "body": "Deze website is een filter. Niet iedereen past bij mijn aanpak. Ik werk het allerliefst met mensen die:",
+          "ctaKey": "secondary",
           "items": [
-            {
-              "title": "Voordeel 1",
-              "body": "Korte, concrete toelichting op het eerste kernpunt."
-            },
-            {
-              "title": "Voordeel 2",
-              "body": "Korte, concrete toelichting op het tweede kernpunt."
-            },
-            {
-              "title": "Voordeel 3",
-              "body": "Korte, concrete toelichting op het derde kernpunt."
-            }
+            { "title": "Verantwoordelijkheid willen nemen", "body": "Je wilt doorpakken, uit je comfortzone, en oude patronen die je tegenhouden voorgoed doorbreken." },
+            { "title": "Eerlijk zijn naar jezelf", "body": "Je erkent dat je niet alle antwoorden hebt en staat open voor ongevraagd (maar liefdevol) advies." },
+            { "title": "Kritische vragen stellen", "body": "Je gelooft niet zomaar iets, je wilt het begrijpen, voelen en ervaren." },
+            { "title": "Echt willen veranderen", "body": "Je verlangt ernaar om weer “heel” te worden en wilt leren hoe je zélf de regie over je gezondheid kunt voeren, en bent bereid hier dingen voor te doen en laten." },
+            { "title": "Weer een beetje kind durven zijn", "body": "Nieuwsgierig, speels en open om iets radicaal nieuws te leren." }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Van symptoom naar bron: een reis terug naar JOU",
+          "body": "Mijn naam is Nancy Lee Wong. Ik ben geen standaard therapeut. Ik ben een doorpakker, een gids en een expert in het verbinden van Oosterse wijsheid met een nuchtere, Westerse blik. Mijn gereedschap is divers, maar ik heb maar één doel: jou leren hoe je jezelf kunt genezen.\n\nMijn Chinese naam is Chunli – Lente Jasmijn 春莉.\n\nGediplomeerd Acupuncturist & Chinese Kruidengeneeskunde: om disbalansen in je lichaam aan te pakken. Tuina Therapeut: voor het bevrijden van vastzittende emoties en spanningen in je spieren en meridianen. Psych-K Facilitator: om beperkende overtuigingen in je onderbewustzijn snel en effectief te veranderen. Gecertificeerd Qigong Instructrice: om je te leren hoe ademen en beweging je zenuwstelsel reguleren. Specialist in Voeding op Constitutie: omdat wat je eet, de basis is van hoe je je voelt. Kortom, therapeut in de traditionele Chinese geneeskunst.\n\nVerder houd ik van koken en heb ik me ook verdiept in de Chinese voedingsleer. Ik behandel uiteenlopende klachten met traditionele Chinese geneeskunst. Mijn specialisatie op het gebied van adem- en bewegingsoefeningen komt uit de Interne Daoïstische geneeskunst, beter bekend als ‘QiGong’ [ 气功 ] en ‘TaiJi’ [ 太极 ]. In de oude klassieke teksten heette dat xingqi [ 行氣 ] en daoyin [ 導引 ]."
+        },
+        {
+          "type": "text",
+          "heading": "Mijn werkwijze",
+          "body": "Ik werk graag effectief en efficiënt. Dat betekent dat ik al mijn kennis en kunde inzet met één doel: dat jij een optimaal resultaat krijgt in zo min mogelijk tijd.\n\nMijn werk moet mij energie geven, anders werkt het niet. Begin 2024 heb ik bewust gekozen om alleen nog te werken met mensen met wie ik echt resoneer. Mensen die verantwoordelijkheid willen nemen, die eerlijk durven kijken naar zichzelf en die bereid zijn om hun patronen te doorbreken.\n\nEn dat betekent ook dat ik afscheid neem wanneer ik merk dat iemand mij energetisch leeg trekt. Ik heb het nodig dat het stroomt. Als ik voel dat iemand alleen maar neemt, blijft hangen in excuses of niet doet wat nodig is, dan zeg ik dat. Heel duidelijk. Dat confronteert — en precies daardoor gaan ze wél bewegen. En dan gebeurt er iets bijzonders: ze gaan harder werken, laten de smoesjes vallen en maken meters. Dáár krijg ik energie van.\n\nJe kunt altijd een kennismakingsgesprek doen om te kijken of ik iets voor je kan betekenen. Ik behandel geen ziektes, maar ik help je lichaam om het zelf weer te doen. Ik faciliteer je lichaam, zodat het weer zijn werk kan doen. Als je bij mij komt, wil ik dat je meteen voelt waar je aan toe bent. Dat scheelt ons beiden tijd, energie en geld.\n\nMijn werk stopt niet als ik op reis ben. Het hart-brein coherentie protocol werkt via videobel net zo krachtig als in persoon. Je hoeft niet in mijn behandelkamer te zitten voor een blijvend resultaat:\n\n“Ik ervaarde rust — maar bij Nancy ervaarde ik opluchting, rust en blijdschap. Zo’n zalig gevoel, allemaal met 1 sessie.”"
+        },
+        {
+          "type": "list",
+          "heading": "Hoe ik werk met jouw lichaam?",
+          "body": "Ik kijk niet naar Westerse diagnoses — dat is niet mijn expertise en ik ben daar ook niet voor opgeleid. Ik kijk vanuit de Traditionele Chinese Geneeswijze. Aan de hand van gerichte vragen per orgaan zie ik waar jouw lichaam uit balans is. Voorbeelden:",
+          "ctaKey": "secondary",
+          "items": [
+            { "title": "Lever", "body": "Wazig zicht, stijve spieren, brosse nagels." },
+            { "title": "Milt", "body": "Drang naar zoet, snel blauwe plekken, zwaar gevoel in de benen." },
+            { "title": "Hart", "body": "Moeite met inslapen, hartkloppingen, bleek." },
+            { "title": "Nieren", "body": "Onderrugklachten, gehoorproblemen, knieproblemen." },
+            { "title": "Longen", "body": "Huidklachten." }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Hoe je lichaam reageert na een sessie?",
+          "body": "Je kunt allerlei reacties ervaren: warmte, kou, tintelingen, jeuk, pijn, moeheid, roodheid, of juist hele goede slaap. Iedereen reageert anders. Alles wat jouw lichaam laat zien, is informatie voor mij.\n\nLaat het me ook weten tussen sessies door. Hoe meer ik weet, hoe beter ik kan bijsturen. En combineer niet allerlei therapievormen door elkaar. Maak eerst jouw traject af en kom daarna bij mij. Hoe zuiverder, hoe beter.\n\nWil je hier meer van weten? Mail mij via info@chunli.nl voor een kennismaking."
+        },
+        {
+          "type": "text",
+          "heading": "Lichaam & geest – Yin & Yang",
+          "body": "Het leven bestaat uit yin en yang. Je kunt lichaam en geest niet los van elkaar zien. In mijn praktijk zie ik keer op keer dat wanneer iemand alleen aan het lichaam werkt, maar niets doet aan stressfactoren of vastgezette emoties, de klachten gewoon terugkomen.\n\nGedachten en emoties kunnen je energie laten stagneren. Denk aan: een oorlogsslachtoffer dat in elkaar duikt bij een harde knal; een kind dat bevriest bij het zien van een hond; iemand die meteen in de verdediging schiet bij een bepaalde opmerking; niet gezien, gehoord, serieus of gewaardeerd voelen.\n\nHet lichaam onthoudt. Alles wat je zintuigen hebben waargenomen zit ergens in je systeem opgeslagen. Wanneer we die herinneringen transformeren, reageert je lichaam niet meer op de oude manier.\n\nDaar gebruik ik onder andere hart-breincoherentie voor (HeartMath Institute, Gregg Braden, Dr. Joe Dispenza, Bruce Lipton); daar bouw ik mijn ervaring mee op en ondertussen link ik dit terug naar de oude Klassieke Chinese teksten. Dit proces is onderdeel van mijn eigen praktijkonderzoek, waar ik actief mee bezig ben.\n\nCliënten zeggen daarna dingen als:\n\n“Als ik eraan denk, weet ik niet meer hoe die persoon eruitziet.”\n\n“Ik schiet niet meer vol als ik denk dat mijn vader ooit overlijdt.”\n\n“Ik ben niet meer jaloers — hij nu wel.”\n\n“Ik zit met verschillende gevoelens en gedachten, ook pijn, zoveel geprobeerd van klassieke tot holistische, was allemaal goed maar niet blijvend; ik ervaarde rust maar bij Nancy ervaarde ik opluchting, rust en blijdschap, zo’n zalig gevoel allemaal met 1 sessie & oefening.”\n\n“Deze sessie is 1000 dollar waard.”\n\nDaarom pak ik dit stuk mee. Wil je dat niet? Dan ben ik niet de juiste therapeut voor jou."
+        },
+        {
+          "type": "pricing",
+          "heading": "Mijn tarieven en tijd",
+          "body": "Holistisch Pakket — zelfredzaamheid als uitgangspunt. Ik geloof in transparantie. Hieronder vind je een overzicht van mijn tarieven, zodat je weet waar je aan toe bent voordat je contact opneemt.\n\nSinds dit jaar bied ik een holistisch pakket aan waarbij ik samen met jou kijk naar wat jij het beste nodig hebt. Mijn voornaamste focus is jouw zelfredzaamheid: ik help je de tools en inzichten te krijgen om zelf regie te nemen over je gezondheid. Ik maak mijzelf het liefst overbodig: wanneer je met de tools, kennis en inzichten die je bij mij hebt opgedaan zelf verder kunt, heb ik mijn doel bereikt. Heb je vragen over wat het beste bij jouw situatie past? Neem gerust contact op — ik denk graag met je mee.\n\nBTW-informatie: omdat ik holistisch werk en het pakket meerdere behandelingen combineert, is het belangrijk om te weten dat niet alle onderdelen onder dezelfde BTW-regels vallen. Vrijgesteld van BTW: acupunctuur, tuina en kruidenconsulten. Niet vrijgesteld van BTW: voedings-, adem- en bewegingsadvies. Bij de facturatie wordt dit voor jou duidelijk uitgesplitst, zodat je altijd een transparant overzicht hebt.\n\nVragen? Twijfel je welke optie het beste bij je past, of wil je gewoon even kennismaken? Mail me via info@chunli.nl of bel 06-27395945.",
+          "items": [
+            { "title": "Nieuw Pakket — 4 sessies", "body": "€ 350,- totaal (4 x 60 minuten; € 87,50 per sessie). Voor nieuwe cliënten werk ik bij voorkeur met een pakket van vier sessies, in te plannen binnen twee weken. De eerste sessie begint altijd met een uitgebreide intake; op basis daarvan kijken we samen welke interventies het meest zinvol zijn: acupunctuur, tuina (Chinese therapeutische massage), Chinese adem- en bewegingsadviezen (Qigong, TaiJi, TaiJiQuan) of Chinese voedings- en kruidenadviezen. Praktisch: het pakket wordt vooraf voldaan. Als ik zelf merk dat mijn aanpak niet bij jou past, stop ik — en dan spreken we samen een eerlijke regeling af." },
+            { "title": "Losse sessie — nieuwe cliënten", "body": "€ 100,- per sessie (60 minuten). Wil je eerst één keer kennismaken zonder je te committeren aan een pakket? Dat is heel begrijpelijk. Je bent van harte welkom voor een losse sessie." },
+            { "title": "Online of telefonisch consult", "body": "€ 100,- per sessie (60 minuten). Ben ik tijdelijk niet fysiek beschikbaar, of woon je verder weg? Dan kunnen we ook online werken via Zoom. Sommige interventies, zoals de adem- en bewegingsoefeningen, lenen zich goed voor een videosessie; cliënten geven aan dat het resultaat niet minder is dan bij een fysieke sessie. Beschikbaar op afspraak — stuur een mail naar info@chunli.nl om een tijd af te spreken." },
+            { "title": "Losse sessie bestaande cliënt t/m 2026", "body": "€ 80,- per sessie (60 minuten). Voor bestaande cliënten geldt een apart tarief: omdat we elkaar al kennen en ik weet hoe jouw lichaam reageert, kunnen we efficiënter werken. Dat mag ook iets terug in de prijs." },
+            { "title": "Losse sessie bestaande cliënt v.a. 2027", "body": "€ 95,- per sessie (60 minuten)." },
+            { "title": "Qigong — 12 lessen", "body": "€ 240,- (€ 20,- per les). Elke donderdagavond 19:00-20:30u, m.u.v. schoolvakanties, feestdagen en cursussen." }
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Behandelweg: focused of verrijkend",
+          "body": "De juiste sfeer is bij Chun Li net zo belangrijk als de behandeling zelf. Daarom kun je kiezen in welke omgeving je het beste tot rust komt en genezing vindt.",
+          "items": [
+            { "title": "Optie 1: De Reguliere Consultatie", "body": "Voor wie de diepgang en rust van een één-op-één sessie verkiest. Volledige focus op u en uw welzijn, zonder afleiding. In deze setting staat u volledig centraal: er vinden geen vragen of interactie plaats met studenten. U ontvangt een diepgaande analyse, een op maat gemaakte behandeling met acupunctuur, tuina, kruidenadvies en/of qigong-oefeningen, en de absolute rust die nodig is voor herstel. Ideaal voor diepgewortelde klachten, stressmanagement, of wanneer u simpelweg behoefte heeft aan uw eigen moment." },
+            { "title": "Optie 2: De Demoklantsessie", "body": "Voor wie een actieve rol wil spelen in het opleiden van de volgende generatie therapeuten. Een unieke, leerzame ervaring tegen een sterk gereduceerd tarief. U komt binnen; de student stelt zich aan u voor en probeert met behulp van een vragenlijst een differentiële TCM-diagnose van uw klacht te stellen. Ik observeer, analyseer of de vragen relevant zijn en help de student waar nodig op weg. Zo nodig vul ik het gesprek vanaf de zijlijn aan en begeleid ik. Omdat onervaren studenten meer tijd nodig hebben, kan het gebeuren dat er geen tijd meer is voor een behandeling; als dank voor uw geduld plannen we dan een nieuwe afspraak waarin ik de behandeling uitvoer, zodat uw klacht alsnog wordt verholpen. Ik doe dit omdat er een tekort is aan stageplekken voor TCM-studenten en ik ze in een veilige omgeving echt goede ervaring wil laten opdoen — en om zorg toegankelijker te maken: ik verlaag mijn tarief onder de voorwaarde dat de student mag leren en fouten mag maken. Ik blijf te allen tijde de behandelend therapeut." }
+          ]
+        },
+        {
+          "type": "faq",
+          "heading": "Veel gestelde vragen over behandelweg (FAQ)",
+          "body": "Twijfelt u welke weg het beste bij u past? Neem gerust contact met mij op. Samen bespreken we uw wensen en doelen, zodat we de meest geschikte keuze voor uw welzijn kunnen maken.",
+          "items": [
+            { "title": "Verlies ik privacy als demoklant?", "body": "Nee. Alle persoonlijke en medische informatie wordt strikt vertrouwelijk behandeld, net als bij een reguliere consultatie. De studenten zijn onderworpen aan een geheimhoudingsplicht. De interactie is professioneel en respectvol." },
+            { "title": "Is de behandeling als demoklant minder effectief?", "body": "Absoluut niet. De kern van de behandeling en de professionaliteit zijn identiek. U ontvangt dezelfde hoogwaardige zorg, alleen verrijkt met een educatief component." },
+            { "title": "Wat als ik mij ongemakkelijk voel tijdens de sessie?", "body": "Dat is volkomen begrijpelijk. Als demoklant staat u centraal. Als u op enig moment aangeeft dat de situatie niet meer prettig is, passen we de setting onmiddellijk aan." }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Gezondheidsabonnement",
+          "body": "Mijn visie is een Gezondheidsabonnement, geïnspireerd op het oude China. Hierbij is het mijn verantwoordelijkheid om je gezond te houden. We werken preventief. Mocht je tussendoor toch ziek worden, behandel ik je (binnen een maximum) gewoon. Jij bent abonnee, ik ben je persoonlijke gezondheidsbeheerder.\n\nDit geheel is in de maak. Houd deze website in de gaten of stuur een mail naar info@chunli.nl zodat ik je op de mailinglijst kan zetten en op de hoogte houd.",
+          "ctaKey": "secondary"
+        },
+        {
+          "type": "text",
+          "heading": "Lessen Qigong",
+          "body": "Elke donderdagavond 19:00-20:30u, m.u.v. schoolvakanties, feestdagen en cursussen.\n\nTijdens mijn lessen leg ik veel uit, zodat je begrijpt hoe de oefeningen gedaan worden en waarom je het op die manier moet doen. Het eindresultaat kan er anders uitzien dan bij je buurvrouw, maar de essentie is belangrijk: niet iedereen is hetzelfde. De bedoeling is niet dat je mij gaat volgen of nadoen, maar dat je het concept snapt, zodat je weet wat je moet doen, met welk doel, en zodat het makkelijker is om dit thuis uit te voeren.\n\nPrijs: € 240,- voor 12 lessen (pinnen/contant). Locatie: Zwarteweg 133, 1431 VL Aalsmeer (loop helemaal door naar achteren, zie je rechts een metalen trap; de rechterdeur is de praktijk). Parkeren kan op het terrein; houd de eerste parkeerplek die voor een deur uitkomt vrij, dat is de parkeerplek van mijn onderbuurman.\n\nWil je meedoen? Mail mij via info@chunli.nl of bel me op 06-27395945.\n\nProefles: TaiJiGong is de langzame variant, waarbij de focus ligt op zoveel mogelijk zuurstof in het lichaam. TaiJiForm is voor lenigheid en flexibiliteit, met gemiddelde snelheid. De snelste is TaiJiQuan, met doelen zelfverdediging en zelfgenezing. De basis is TaiJiForm en TaiJiGong; pas wanneer het in je onderbewustzijn zit, komt TaiJiQuan, omdat je niet meer hoeft na te denken en het een reflex is geworden. De snelle beweging kun je alleen bereiken wanneer je in ontspanning bent."
+        },
+        {
+          "type": "contact-block",
+          "heading": "Contact",
+          "body": "Chunli — Traditionele Chinese Geneeskunst, Nancy Lee Wong. Zwarteweg 133, 1431 VL Aalsmeer. Bereikbaar met auto, fiets en OV. Licentienummer 0206780111212. KvK-nummer: 96812249.",
+          "links": [
+            { "label": "info@chunli.nl", "href": "mailto:info@chunli.nl" },
+            { "label": "06 – 27 39 59 45", "href": "tel:+31627395945" },
+            { "label": "Instagram", "href": "https://www.instagram.com/chunlilee/" },
+            { "label": "LinkedIn", "href": "https://www.linkedin.com/in/nancy-wong/" },
+            { "label": "Mijn blog (Substack)", "href": "https://substack.com/@nancy782968/posts" },
+            { "label": "Nieuwsbrief (LaPosta)", "href": "https://laposta.nl/f/sszj0mjgbslo" },
+            { "label": "Route (Google Maps)", "href": "https://maps.app.goo.gl/aJgvyeygyZrjw7Ja" }
           ]
         }
       ]
     },
     {
-      "id": "diensten",
-      "slug": "/diensten",
-      "title": "Diensten — [Klantnaam]",
-      "description": "Overzicht van de belangrijkste diensten en werkwijze.",
+      "id": "testimonials",
+      "slug": "/testimonials",
+      "title": "Testimonials — Chunli",
+      "description": "Ervaringen van cliënten en studenten over behandelingen, workshops en lessen bij Nancy Lee Wong (Chunli).",
       "sections": [
         {
           "type": "page-header",
-          "heading": "Onze diensten",
-          "subheading": "Duidelijke opbouw die makkelijk te mappen is naar blokken, secties of componenten."
+          "heading": "Testimonials",
+          "subheading": "Wat cliënten en studenten zeggen over behandelingen, workshops en lessen bij Chunli."
+        },
+        {
+          "type": "list",
+          "heading": "Ervaringen van cliënten",
+          "items": [
+            { "title": "Sessie-ervaring", "body": "“Ik ervaarde rust — maar bij Nancy ervaarde ik opluchting, rust en blijdschap. Zo’n zalig gevoel, allemaal met 1 sessie.”" },
+            { "title": "Bella, klinisch psycholoog en psychotherapeut", "body": "“De sessie met Nancy is erg prettig; ze stelde mij op mijn gemak, alles wat er gebeurt wordt verwelkomd en aangemoedigd. Nancy is scherp, legt verbanden, checkt alles grondig. Er is geen haast. Het resultaat van mijn sessie is dat mijn oerangst, ontstaan in mijn vroege jeugd, na ruim 40 jaar weg is en mijn emotionele volwassene nu vrij is om mezelf te zijn. Het is wonderbaarlijk hoe snel dit is gegaan en tegelijkertijd down to earth, met een heel eenvoudige en begrijpelijke procedure. Dankjewel Nancy!”" },
+            { "title": "Acute rugklachten", "body": "“Ik ben bij Nancy terechtgekomen met acute rugklachten en kon bijna niet meer goed lopen. Ik werd heel fijn geholpen en voelde me meteen serieus genomen. Al na de eerste behandeling nam de pijn duidelijk af. Ik kreeg goede oefeningen en praktische adviezen mee, waar ik thuis direct mee aan de slag kon. Ik kan haar van harte aanbevelen!”" },
+            { "title": "Intake en traumaverwerking", "body": "“Ik had een afspraak gemaakt voor een intake voor acupunctuur bij meerdere lichamelijke klachten. Door Nancy haar vraagstelling kwam ze erachter dat mijn lichamelijke klachten meer te maken hadden met meerdere trauma’s in mijn leven. Ze heeft daar de behandeling op gestart en dat was een bijzondere reis. Ik heb niet eerder zo’n grondige en resultaatgerichte behandeling gekregen. Ik ben nog niet klaar, maar ben al na 1 keer tot veel inzichten gekomen waar ik mee aan de slag kan.”" },
+            { "title": "Onafhankelijkheid als doel", "body": "“Wat mij erg aanspreekt in de aanpak van Nancy is dat zij je onafhankelijkheid wil bevorderen in je gezond zijn. Ze wil je niet ‘voor altijd’ als klant houden, wat je elders vaak verhuld toch tegenkomt. Ze heeft daarnaast een hele gereedschapskist aan mogelijkheden waaruit ze put: massage, heart coherence, acupunctuur, oefeningen of voeding. Dit maakt haar een aanrader.”" },
+            { "title": "Qigong-les", "body": "“Ik heb de les als zeer positief ervaren. Zowel de theorie als de praktijkoefeningen werden duidelijk en helder uitgelegd, onderbouwd met mooie voorbeelden en casussen. Wat ik vooral interessant vind is dat het lichaam zelfhelend is, en dat ik dat nu via meerdere theorieën heb mogen ervaren. Vooral het niet weggaan van de pijn, maar er juist naartoe bewegen, ervaar ik als zeer helend. Ik ga deze ervaring zeker toepassen in mijn dagelijks leven!”" },
+            { "title": "Hans, TuiNa-traject", "body": "“Ik ben een maand onder behandeling geweest bij Nancy. Ik ging naar haar vanwege klachten aan nek, rug en onderrug, maar vooral door aanhoudende vermoeidheid en een wazig, ‘waterig’ gevoel in mijn hoofd. Waar die mistigheid van tevoren een 7 of 8 was op een schaal van 10, was het na de eerste sessie al vrijwel verdwenen. Nancy kijkt verder dan alleen de fysieke klacht en weet onderliggende stagnaties helder naar voren te brengen. Door de combinatie van haar holistische aanpak, persoonlijke voedingsadviezen en de TuiNa-massages voelt mijn lichaam weer beter doorbloed, is alles losser en stroomt de energie weer. Ik zit veel beter in mijn vel, ben alerter en heb echt mijn kracht terug.”" },
+            { "title": "Jeanette, workshop Qigong", "body": "“Ik heb een workshop Qigong gevolgd. Ik had heel veel last van mijn knieën en kon niet zonder pijn door mijn knieën. Door Chinese rijstepap te eten heb ik een heel stuk minder last van mijn spijsvertering, en na de qigong-les voelde ik wonderbaarlijk gelijk al verbetering. Ook doe ik iedere dag oefeningen en ik voel dat mijn lichaam is veranderd. Op mijn werk moet ik regelmatig door mijn knieën en dit gaat nu heel soepel. Dank je wel Nancy, jij bent een waardevol persoon met zoveel kennis.”" },
+            { "title": "Yogadocente over de workshop", "body": "“I enjoyed attending Nancy’s workshop. She is a highly professional and passionate teacher who shares her knowledge with clarity, enthusiasm, and care. The workshop was practical, inspiring, and immediately applicable. As a yoga teacher myself, she gave me insights and techniques that I can use in my own classes.”" }
+          ]
         }
       ]
     },
     {
-      "id": "over-ons",
-      "slug": "/over-ons",
-      "title": "Over ons — [Klantnaam]",
-      "description": "Korte introductie van het team, de werkwijze en de achtergrond van het bedrijf.",
+      "id": "masterclass-stress-verminderen",
+      "slug": "/masterclass-stress-verminderen",
+      "title": "Events — Masterclass Stress verminderen",
+      "description": "Masterclass Stress verminderen: Nancy Wong deelt kennis over TCM, qigong, voeding en ademhaling. Vul de vragenlijst in en bepaal mee wat er eerst komt.",
       "sections": [
         {
           "type": "page-header",
-          "heading": "Over ons",
-          "subheading": "Korte introductie van het team en de werkwijze."
+          "heading": "Masterclass Stress verminderen",
+          "subheading": "Ik heb veel te delen — maar wat wil jíj leren?"
+        },
+        {
+          "type": "text",
+          "heading": "Wie ik ben",
+          "body": "Ik ben Nancy Wong, TCM therapeut in Aalsmeer. In de afgelopen jaren heb ik een wereld aan kennis opgebouwd. Ik ben opgeleid in acupunctuur, tuina en qigong, ik studeer af in TCM voeding (mijn scriptie gaat over wat je kunt eten bij griep en verkoudheid), en ik doe onderzoek naar tǔ gù nà xīn 吐故纳新 — een methode om overtuigingen te transformeren via ademhaling en beweging. Ik ben een directe leerling van Professor Dr. Yan Kwai Leung PhD, een wereldspecialist op het gebied van ademen en bewegen als zelfhelend vermogen.\n\nMaar voordat ik zomaar iets ga maken, wil ik eerst iets weten: wat wil jíj leren? Want kennis die niet aansluit bij jouw vraag, helpt je niet verder. En jouw tijd is te waardevol om te besteden aan iets wat niet voor jou bedoeld is.\n\nDaarom vraag ik je om 5 minuten de tijd te nemen en een korte vragenlijst in te vullen."
+        },
+        {
+          "type": "list",
+          "heading": "Wat kun je verwachten?",
+          "body": "De vragenlijst bestaat uit 5 onderdelen:",
+          "items": [
+            { "title": "Wie ben jij", "body": "Wie ben jij en wat drijft je?" },
+            { "title": "Onderwerpen", "body": "Welke onderwerpen spreken je aan — van Qigong tot TCM voeding tot innerlijke transformatie?" },
+            { "title": "Leervorm", "body": "Hoe wil je leren — live, opgenomen, kort of uitgebreid?" },
+            { "title": "Investering", "body": "Wat is voor jou een eerlijke investering?" },
+            { "title": "Grootste gezondheidsvraag", "body": "Wat is jouw grootste gezondheidsvraag op dit moment? Die laatste vraag is voor mij de belangrijkste — dáár begint alles." }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Vul de vragenlijst in",
+          "body": "Alvast hartelijk dank. Jouw antwoorden bepalen direct wat ik als eerste ga ontwikkelen — en jij bent als eerste op de hoogte.\n\nDe vragenlijst staat op de events-pagina van chunli.nl (klik op “Vul de vragenlijst hier in” op de bronsite).",
+          "ctaKey": "secondary"
+        },
+        {
+          "type": "text",
+          "heading": "I have a lot to share — but what do you want to learn?",
+          "body": "My name is Nancy Wong, TCM therapist based in Aalsmeer, the Netherlands. Over the past years I have built up a world of knowledge. I am trained in acupuncture, tuina and qigong, I am completing my studies in TCM nutrition (my thesis focuses on what you can eat to prevent and recover from colds and flu), and I am conducting research into TuGu NaXin — a method for transforming beliefs through breathing and movement. I am a direct student of Professor Dr. Yan Kwai Leung PhD, a world specialist in breathing and movement as self-healing practice.\n\nBut before I create anything, I want to know one thing first: what do you want to learn? Because knowledge that doesn’t connect to your question won’t help you. That’s why I’m asking you to take just 5 minutes to fill in a short survey — with five parts about who you are, which topics speak to you, how you like to learn, what feels like a fair investment, and your biggest health question right now. Your answers will directly shape what I develop first — and you’ll be the first to know when it’s ready."
         }
       ]
     },
     {
-      "id": "contact",
-      "slug": "/contact",
-      "title": "Contact — [Klantnaam]",
-      "description": "Neem direct contact op voor vragen of een vrijblijvend gesprek.",
+      "id": "retraite-oost-onmoet-west",
+      "slug": "/retraite-oost-onmoet-west",
+      "title": "Retraite — Oost ontmoet West",
+      "description": "Retraite met Dr. Sara Pugh & Nancy Wong (Chun Li): TCG, Daoïstische bewegingsleer, therapeutisch koken, natuurbeleving en Quantum Biology. 3 t/m 10 oktober 2026.",
       "sections": [
         {
-          "type": "contact-block",
-          "heading": "Direct contact",
-          "body": "Vul het formulier in of neem rechtstreeks contact op via de bekende kanalen."
+          "type": "page-header",
+          "heading": "Retraite — Oost ontmoet West",
+          "subheading": "Met Dr. Sara Pugh & Nancy Wong (Chun Li). Voertalen: Nederlands en Engels. Een unieke week waarin oude wijsheid en moderne wetenschap samenkomen."
+        },
+        {
+          "type": "text",
+          "heading": "Over deze retraite",
+          "body": "Deze retraite combineert Traditionele Chinese Geneeskunde (TCG), Daoïstische bewegingsleer uit de school van Professor YK Leung, therapeutisch koken, natuurbeleving en moderne Quantum Biology. Samen ontdekken we hoe eeuwenoude Oosterse gezondheidssystemen en hedendaagse wetenschappelijke inzichten elkaar kunnen versterken — ter ondersteuning van vitaliteit, veerkracht en welzijn.\n\nBalans is alles — yin en yang. Deze week slaat een brug tussen Oosterse wijsheid en Westerse wetenschap: de principes van TCG, Qi-cultivatie en de Vijf Elementen ontmoeten moderne inzichten in energie, biochemie en menselijke prestatie.\n\nWe verkennen zowel de Chinese als de Westerse Vijf Elementen-traditie. In plaats van deze systemen door elkaar te mengen, eren we de eigenheid van elke traditie en onderzoeken we hoe moderne wetenschap kan helpen om deze oude leer beter te begrijpen en waarderen."
+        },
+        {
+          "type": "list",
+          "heading": "Wat je leert en ervaart",
+          "items": [
+            { "title": "TCG en de Vijf Elementen", "body": "Traditionele Chinese Geneeskunde en de Vijf Elementen; Daoïstische principes voor gezondheid en een lang leven." },
+            { "title": "Werk van Professor YK Leung", "body": "Introductie in het werk van onze leraar, Professor Dr. Yan Kwai Leung PhD van ACHE Research." },
+            { "title": "Tai Ji Gong, Tai Ji Wu en Tai Ji Quan", "body": "Medische Qigong, lenigheid/flexibiliteit en martiale vormen." },
+            { "title": "Therapeutisch koken en TCG-voeding", "body": "De maaltijden worden aangeboden, maar jij kookt ze mee." },
+            { "title": "Quantum Biology", "body": "Biochemie, mitochondriën en energieproductie; natuurbeleving en circadiane gezondheid." },
+            { "title": "Persoonlijk advies", "body": "Persoonlijke voedings- en leefstijladviezen; persoonlijk Vijf-Elementen inzicht in jouw gezondheid." }
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Hoogtepunten",
+          "items": [
+            { "title": "Dagelijkse beweging", "body": "Dagelijkse beweging en Qi-cultivatie; aarding en verbinding met de natuurlijke ritmes." },
+            { "title": "Kookworkshops", "body": "Therapeutische kookworkshops met Nancy Wong; voedingsenergetica en constitutionele voeding; ontdek welke voeding jouw Hart, Milt, Long, Nier en Lever ondersteunt." },
+            { "title": "Natuur", "body": "Bergwandelingen en tochten naar watervallen; bezoeken aan bijzondere natuurplekken." },
+            { "title": "Educatie", "body": "Educatiesessies over Quantum Biologie; inzicht in orgaan-meridiaanrelaties; een venster op het werk van Professor YK Leung." }
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Wat neem je mee naar huis",
+          "items": [
+            { "title": "Begrip", "body": "Een dieper begrip van je constitutie en gezondheidspatronen; praktische kennis van TCG-voeding." },
+            { "title": "Vaardigheden", "body": "Eenvoudige therapeutische recepten en kookvaardigheden; dagelijkse beweeg- en ademhalingsoefeningen." },
+            { "title": "Bewustzijn", "body": "Bewustzijn van hoe licht, voeding, natuur en leefstijl je gezondheid beïnvloeden." },
+            { "title": "Actieplan", "body": "Een persoonlijk actieplan voor gezondheid en welzijn." }
+          ]
+        },
+        {
+          "type": "list",
+          "heading": "Ervaringen",
+          "items": [
+            { "title": "Astrid, verpleegkundige (Nederland)", "body": "“Nancy legde zowel de theorie als de praktische oefeningen helder en toegankelijk uit, ondersteund door sterke voorbeelden en casussen. Wat ik bijzonder interessant vind, is dat het lichaam zelfhelend is — en dat ik dit nu vanuit meerdere invalshoeken heb mogen ervaren.”" },
+            { "title": "John Fox (Ierland)", "body": "“Ik had de eer om Chun Li te ervaren onder begeleiding van Nancy Wong. Ik heb last van een overactieve geest en blokkades in mijn lichaam. Er werd naar me geluisterd, waardoor ik kon ontspannen en eerlijk kon zijn. Ik heb technieken meegekregen die me in toekomstige situaties helpen.”" }
+          ]
+        },
+        {
+          "type": "pricing",
+          "heading": "Praktisch",
+          "body": "Data: 3 t/m 10 oktober 2026. Hosts: Dr. Sara Pugh & Nancy Wong L.ac, L.TM. L.H. Talen: Nederlands, Engels, Chinees. Investering: € 1.300,- (inclusief accommodatie en alle maaltijden).\n\nWat deze retraite uniek maakt: deze combinatie — TCG, therapeutisch koken, Daoïstische beweging, natuurbeleving, Quantum Biology en moderne gezondheidsinzichten in één week — vind je zelden ergens anders.\n\nBoeken of meer weten? Plan een vrijblijvend Zoom-kennismakingsgesprek om te ontdekken of deze retraite bij jou past. Er is plaats voor een beperkt aantal deelnemers — wees er op tijd bij. Meer informatie: zie de brochure “Quantum Chinese Geneeskunde Retraite” op de retraite-pagina van chunli.nl.",
+          "items": [
+            { "title": "Voor wie", "body": "Voor iedereen met interesse in TCG, Quantum Biology, therapeutisch koken, beweging, longevity, energiecultivatie en holistische benaderingen van gezondheid." }
+          ]
         }
       ]
     },
     {
-      "id": "privacy",
-      "slug": "/privacy",
-      "title": "Privacy — [Klantnaam]",
-      "description": "Privacyverklaring en informatie over de verwerking van persoonsgegevens.",
+      "id": "stage-bij-chunli",
+      "slug": "/stage-bij-chunli",
+      "title": "Stage bij Chunli",
+      "description": "Stage bij Chun Li — Traditionele Chinese Geneeskunst in Aalsmeer: klinische stage voor gemotiveerde TCM-studenten in een warme, ondersteunende community.",
       "sections": [
         {
           "type": "page-header",
-          "heading": "Privacyverklaring",
-          "subheading": "Hoe wij omgaan met persoonsgegevens en welke rechten bezoekers hebben."
+          "heading": "Stage bij Chun Li",
+          "subheading": "Van harte welkom op de stage-pagina van Chun Li — Traditionele Chinese Geneeskunst in Aalsmeer."
+        },
+        {
+          "type": "text",
+          "heading": "Over Chun Li",
+          "body": "Ik ben Nancy Chun Li Lee en ik open mijn praktijk met veel warmte voor gemotiveerde TCM-studenten. Mijn diepste wens is om een liefdevolle, ondersteunende community te creëren waarin je jezelf mag zijn, fouten mag maken, en stap voor stap mag groeien tot een zelfverzekerde, capabele therapeut. Hier in mijn praktijk voel je je welkom, veilig en gezien — precies zoals in een warme familie.\n\nMijn praktijk ligt aan de Zwarteweg 133, 1431 VL Aalsmeer. Ik ben gespecialiseerd in Qigong, Taiji, Xing Qi Dao Yin Shu en zelfhelend werken met ademhaling en beweging. Daarnaast werk ik met Tuina-therapie en acupunctuur. Mijn aanpak is patiëntgericht en integratief: ik coach mensen eerst naar hun eigen zelfhelend vermogen; als dat onvoldoende helpt, pas ik zachte Tuina of acupunctuur toe. Ik geloof sterk in de verbinding tussen lichaam, emoties en voeding — vandaar ook mijn passie voor constitutiegerichte kookcursussen.\n\nIk promoot graag zelfheling door middel van ademhaling en beweging, en deel graag mijn ervaring als groepsleider van ACHE Research Nederland. Wie geïnteresseerd is, kan ook een stage overwegen in de prachtige natuur van Dan Lu Shan in Hechi."
+        },
+        {
+          "type": "text",
+          "heading": "Hoe ziet een stage bij ons eruit?",
+          "body": "Dagen: maandag, dinsdag, donderdag en vrijdag. Tijden: 9:00 – 14:00 uur (met lunchpauze om 12:00). Zondag alleen in overleg wanneer mijn agenda het toelaat.\n\nJe stapt direct in de klinische praktijk: je doet intakes (onder supervisie), stelt vragen aan cliënten, verricht tongdiagnose, voelt de pols, palpeert spieren en spanningen, observeert en evalueert. Er is volop ruimte voor echte patiëntinteractie en praktische ervaring met de 5 elementen, yin-yang in de praktijk en de dagelijkse flow van een TCM-praktijk. Je leert vaak meer dan in een schoolsetting mogelijk is, omdat je midden in het echte werk staat.\n\nWat je zult leren: we focussen op hands-on klinische vaardigheden en het ontwikkelen van je intuïtie en zelfvertrouwen. Je mag “te veel” vragen stellen, soms irrelevante vragen stellen, en leren hoe je een intake nog beter kunt maken. Fouten maken hoort erbij — juist daar leer je het meest. Ik begeleid je met geduld en begrip.\n\nDaarnaast moedig ik je van harte aan om zelf ook patiënt te zijn in de praktijk als je dat wenst. Ik help je graag met je eigen gezondheid: zo leer je je eigen constitutie beter kennen, word je zelf gezonder, en ontdek je hoe natuurlijk het is om hulp te vragen aan je medestudenten."
+        },
+        {
+          "type": "list",
+          "heading": "Onze doelstellingen",
+          "items": [
+            { "title": "Vorming", "body": "Bijdragen aan de vorming van capabele, zelfverzekerde TCM-therapeuten; de kwaliteit van TCM in Nederland verhogen." },
+            { "title": "Community", "body": "Een warme community creëren waarin therapeuten elkaar steunen in plaats van alleen te werken." },
+            { "title": "Netwerk", "body": "Een netwerk opbouwen waarin we elkaar kunnen doorverwijzen en ondersteunen." },
+            { "title": "Echte ervaring", "body": "Jou helpen om al tijdens je stage ervaring op te doen met echte cliënten, zodat je later gemakkelijker je eigen praktijk en cliëntennetwerk kunt opbouwen." },
+            { "title": "Toekomst", "body": "Voorbereiden op mijn toekomstige reizen: betrouwbare therapeuten die mijn cliënten met dezelfde zorg en aandacht kunnen begeleiden." }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "De community-sfeer",
+          "body": "Bij Chun Li vind je een veilige, collaboratieve en bemoedigende omgeving in een echte praktijk. We moedigen aan dat studenten elkaar vinden, ondersteunen en helpen — ook als iemand gezondheidsproblemen heeft. Je mag altijd praten over wat je moeilijk vindt. Zo nodig kunnen we samen een TCM-sessie doen, zodat je zelf ook de helende werking van de behandeling kunt ervaren.\n\nHier hoef je niet bang te zijn; je mag zijn wie je bent. Samen bouwen we aan een community waarin we voor elkaar zorgen, elkaar doorverwijzen en elkaar sterker maken."
+        },
+        {
+          "type": "pricing",
+          "heading": "Praktische informatie",
+          "body": "Kleding: netjes en verzorgd, schone nagels. Maximum 4 studenten per dag. Vertrouwelijkheid van cliëntgegevens is vanzelfsprekend.",
+          "items": [
+            { "title": "Stagekosten", "body": "€ 87,50 per stageperiode (een dag van 9:00 tot 14:00 uur). Dit is een bijdrage voor de volledige dagbegeleiding, supervisie, praktische ervaring en de warme leeromgeving." },
+            { "title": "Persoonlijke TCM-behandeling tijdens je stage", "body": "Wanneer er na het inplannen van reguliere cliënten nog een plek vrij is, mag je als extra bonus een individuele behandeling ontvangen; dat is een cadeau binnen de stagebijdrage van € 87,50. Het democliënt-tarief van € 60 geldt alleen wanneer iemand uitsluitend voor een losse behandeling komt, niet in combinatie met een stagedag. Reguliere cliënten hebben altijd voorrang." },
+            { "title": "Demoklantsessie", "body": "Naast de stage kun je als cliënt deelnemen aan een demoklantsessie met een student onder supervisie, tegen een sterk gereduceerd tarief — zie de behandelweg-sectie op de homepage." }
+          ]
+        },
+        {
+          "type": "faq",
+          "heading": "FAQ — veelgestelde vragen over de stage",
+          "items": [
+            { "title": "Ik heb nog geen ervaring met intakes. Hoe weet ik of ik het goed doe?", "body": "Maak je geen zorgen — juist daarom ben je hier! Bij Chun Li mag je intakes oefenen in een veilige omgeving. Mijn cliënten weten van tevoren dat ze demo-cliënt zijn en dat studenten onder supervisie werken. Je mag fouten maken; daar leer je het meest van. Ik ben er om je rustig te begeleiden." },
+            { "title": "Mag ik vragen stellen tijdens de stage?", "body": "Zeker. Je mag “te veel” vragen stellen, soms irrelevante vragen stellen, en zo leren welke vragen echt zinvol zijn. Ik begeleid je met geduld en begrip." },
+            { "title": "Wil je mijn stageformulieren ondertekenen?", "body": "Ja, dat doe ik. We houden samen bij wat je hebt gedaan en geleerd, zodat je stageverslag en formulieren compleet zijn." },
+            { "title": "Kan ik tijdens mijn stage zelf een behandeling ontvangen?", "body": "Ja, wanneer er na het inplannen van reguliere cliënten nog een plek vrij is, mag je als extra bonus een individuele behandeling ontvangen binnen de stagebijdrage. Reguliere cliënten hebben altijd voorrang." },
+            { "title": "Waarom moet ik een stagebijdrage betalen terwijl andere praktijken dat niet vragen?", "body": "De bijdrage dekt de volledige dagbegeleiding, supervisie en de warme leeromgeving met maximaal 4 studenten per dag. Zo kan ik de praktijk gezond en gastvrij houden en op lange termijn nog meer studenten ondersteunen." },
+            { "title": "Ik ben geïnteresseerd in de studiereis naar China. Waar vind ik meer informatie?", "body": "De studiereis naar Dan Lu Shan in Hechi is nog in de testfase; we proberen het eerst uit met een kleine groep studenten. Voor de laatste mogelijkheden kun je contact met me opnemen." }
+          ]
+        },
+        {
+          "type": "text",
+          "heading": "Hoe meld je je aan?",
+          "body": "Stuur een e-mail naar nancy@chunli.nl met als onderwerp “Stage”. Vertel kort wie je bent, in welk jaar je studeert en waarom je graag bij Chun Li stage wilt lopen. We reageren snel en persoonlijk.\n\nHeb je vragen? Voel je vrij om contact op te nemen. Ik kijk ernaar uit om je te ontmoeten en samen te groeien — als student, als therapeut, en als deel van onze groeiende ChunLi-familie.\n\nMet warme groet,\nNancy Chun Li Lee\n\nStudent Yvonne: “I learned so much from the real cases with Nancy: she facilitated and stimulated the way so I could face patients with the right questions. She is open and direct, which helps the entire learning season.”\n\nStudent Daan: “De stage bij Nancy heeft me meer motivatie en zelfvertrouwen gegeven.”",
+          "ctaKey": "primary"
+        }
+      ]
+    },
+    {
+      "id": "disclaimer-en-annulering",
+      "slug": "/disclaimer-en-annulering",
+      "title": "Disclaimer, privacy verklaring en annulering — Chunli",
+      "description": "Disclaimer, medische disclaimer, aansprakelijkheid, privacyverklaring en annuleringsvoorwaarden van Chunli — Traditionele Chinese Geneeskunst.",
+      "sections": [
+        {
+          "type": "page-header",
+          "heading": "Disclaimer, privacy verklaring en annulering",
+          "subheading": "De voorwaarden en verklaringen die gelden voor de website, behandelingen, lessen en workshops van Chunli."
+        },
+        {
+          "type": "text",
+          "heading": "1. Algemene disclaimer",
+          "body": "De informatie op deze website is bedoeld voor algemene informatiedoeleinden. Hoewel we ons uiterste best doen om ervoor te zorgen dat de informatie actueel en nauwkeurig is, kunnen we geen garanties geven voor de volledigheid, nauwkeurigheid, betrouwbaarheid of geschiktheid van de informatie op deze website. Het gebruik van de informatie op deze website is op eigen risico.\n\nChunli is niet aansprakelijk voor enige directe, indirecte, speciale, incidentele of gevolgschade van welke aard dan ook die voortvloeit uit of in enig opzicht verband houdt met het gebruik van of de interpretatie van de informatie op deze website. De links naar andere websites worden verstrekt voor het gemak van de gebruiker en betekenen niet dat Chunli de inhoud van die sites onderschrijft. Deze disclaimer kan van tijd tot tijd worden herzien en bijgewerkt; gebruikers wordt geadviseerd deze pagina regelmatig te raadplegen."
+        },
+        {
+          "type": "text",
+          "heading": "2. Medische disclaimer (acupunctuur, kruiden, tuina, voedingsleer)",
+          "body": "Geen reguliere geneeskunde: de aangeboden behandelingen vallen onder de complementaire/alternatieve geneeswijzen. Zij vervangen nooit een consult, diagnose of behandeling van een reguliere arts of medisch specialist. Raadpleeg bij gezondheidsklachten altijd eerst uw huisarts.\n\nEigen verantwoordelijkheid: u bent zelf verantwoordelijk voor het nemen van een weloverwogen beslissing om een behandeling te ondergaan. De therapeut aanvaardt geen aansprakelijkheid voor eventuele gevolgen van het (niet) opvolgen van adviezen.\n\nKruiden: de gebruikte Chinese kruiden zijn voedingssupplementen en geen geregistreerde geneesmiddelen in de zin van de Europese geneesmiddelenwetgeving. De werking kan per persoon verschillen.\n\nResultaten: resultaten van behandelingen zijn niet gegarandeerd en kunnen per cliënt verschillen. Er worden geen uitlatingen gedaan die als genezingsbeloften kunnen worden opgevat."
+        },
+        {
+          "type": "text",
+          "heading": "3. Disclaimer voor lessen en workshops (Qigong, Taiji, kookworkshops)",
+          "body": "Lichamelijke activiteit: deelname aan Qigong, Taiji en eventuele bewegingsoefeningen tijdens kookworkshops gebeurt op eigen risico. U dient zelf te beoordelen of een oefening binnen uw fysieke mogelijkheden ligt. Bij twijfel of bestaande klachten wordt aangeraden vooraf een arts te raadplegen.\n\nKookworkshops: tijdens kookworkshops wordt gewerkt met ingrediënten die allergieën kunnen veroorzaken (zoals gluten, noten, soja). Het is uw eigen verantwoordelijkheid om voor aanvang van de workshop allergieën of dieetwensen door te geven. De praktijk is niet aansprakelijk voor eventuele allergische reacties."
+        },
+        {
+          "type": "text",
+          "heading": "4. Aansprakelijkheid",
+          "body": "Chun Li / Nancy Wong is niet aansprakelijk voor schade van welke aard ook, die het gevolg is van handelen of nalaten naar aanleiding van de op deze website verstrekte informatie of deelname aan behandelingen, lessen of workshops, tenzij sprake is van opzet of grove schuld."
+        },
+        {
+          "type": "text",
+          "heading": "5. Privacy verklaring en annulering",
+          "body": "Voor de volledige, actuele privacyverklaring en de annuleringsvoorwaarden (onder andere over het annuleren van afspraken, pakketten, lessen en de retraite) verwijzen wij naar de disclaimer- en annuleringspagina op chunli.nl; daar staan tevens de contactgegevens voor vragen over uw gegevens.\n\nContact bij vragen: info@chunli.nl."
         }
       ]
     }

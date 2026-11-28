@@ -8,11 +8,16 @@ const NAV_FIELDS = ['label', 'slug'];
 const CTA_FIELDS = ['label', 'href'];
 const PAGE_FIELDS = ['id', 'slug', 'title', 'description', 'sections'];
 const ITEM_FIELDS = ['title', 'body'];
+const LINK_FIELDS = ['label', 'href'];
 const SECTION_FIELDS = {
   hero: ['type', 'heading', 'subheading', 'ctaKey'],
   highlights: ['type', 'heading', 'items'],
   'page-header': ['type', 'heading', 'subheading'],
-  'contact-block': ['type', 'heading', 'body'],
+  'contact-block': ['type', 'heading', 'body', 'links'],
+  text: ['type', 'heading', 'subheading', 'body', 'ctaKey'],
+  list: ['type', 'heading', 'body', 'ctaKey', 'items'],
+  pricing: ['type', 'heading', 'body', 'ctaKey', 'items'],
+  faq: ['type', 'heading', 'body', 'ctaKey', 'items'],
 };
 
 const pick = (obj, fields) => {
@@ -41,6 +46,7 @@ export function toPublicDto(source) {
     page.sections = (p.sections ?? []).map((s) => {
       const out = pick(s, SECTION_FIELDS[s?.type] ?? ['type']);
       if (Array.isArray(out.items)) out.items = out.items.map((i) => pick(i, ITEM_FIELDS));
+      if (Array.isArray(out.links)) out.links = out.links.map((l) => pick(l, LINK_FIELDS));
       return out;
     });
     return page;
