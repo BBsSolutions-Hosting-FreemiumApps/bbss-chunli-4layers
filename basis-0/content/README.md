@@ -18,12 +18,20 @@
 ## Toegestane `sections[].type`-waarden
 Het schema (`pages.schema.json`) definieert de toegestane `type`-waarden en verplichte velden per sectie — renderers hoeven zo nooit te gokken:
 
-| `type` | Verplichte velden |
-| :--- | :--- |
-| `hero` | `heading`, `subheading`, `ctaKey` (`primary` of `secondary`) |
-| `highlights` | `heading`, `items[]` met per item `title` + `body` |
-| `page-header` | `heading`, `subheading` |
-| `contact-block` | `heading`, `body` |
+| `type` | Verplichte velden | Optionele velden |
+| :--- | :--- | :--- |
+| `hero` | `heading`, `subheading`, `ctaKey` (`primary` of `secondary`) | — |
+| `highlights` | `heading`, `items[]` met per item `title` + `body` | — |
+| `page-header` | `heading`, `subheading` | — |
+| `contact-block` | `heading`, `body` | `links[]` met per item `label` + `href` (start met `/`, `http(s)://`, `mailto:` of `tel:`) |
+| `text` | `heading`, `body` | `subheading`, `ctaKey` |
+| `list` | `heading`, `items[]` met per item `title` + `body` | `body`, `ctaKey` |
+| `pricing` | `heading`, `items[]` met per item `title` + `body` | `body`, `ctaKey` |
+| `faq` | `heading`, `items[]` met per item `title` + `body` | `body`, `ctaKey` |
+
+- `body` is platte tekst; alinea's worden gescheiden door een lege regel (`\n\n`) en door de renderer als losse `<p>`-elementen gerenderd.
+- `links` is bedoeld voor (en wordt alleen gerenderd in) `contact-block`; externe URL's horen hier, niet in `cta.href` (dat beperkt is tot `/`, `mailto:` en `tel:`).
+- `faq` wordt zonder client-side JS gerenderd als `details`/`summary`-blokken.
 
 Een nieuw sectietype wordt eerst in `pages.schema.json` en deze tabel vastgelegd (met `CHANGELOG.md`-entry) voordat renderers het gebruiken.
 

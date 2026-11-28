@@ -10,8 +10,8 @@ test('build genereert per pagina index.html met noindex meta, plus _headers en t
   const out = join(tmpdir(), `variant-a-build-${process.pid}`);
   try {
     const { pages } = build({ outDir: out });
-    assert.equal(pages, 5);
-    for (const slug of ['/', '/diensten', '/over-ons', '/contact', '/privacy']) {
+    assert.equal(pages, 6);
+    for (const slug of ['/', '/testimonials', '/masterclass-stress-verminderen', '/retraite-oost-onmoet-west', '/stage-bij-chunli', '/disclaimer-en-annulering']) {
       const f = join(out, slug === '/' ? 'index.html' : `${slug}/index.html`);
       assert.ok(existsSync(f), `${f} ontbreekt`);
       const html = readFileSync(f, 'utf8');

@@ -21,7 +21,8 @@ test('productie: pagina → 200, zónder noindex, zónder debug', async () => {
   assert.equal(res.headers.get('x-robots-tag'), null);
   const body = await res.text();
   assert.ok(!body.includes('name="robots"'));
-  assert.ok(!body.includes('<details'));
+  // faq-secties gebruiken legitiem <details> in de content; het debugblok is specifiek class="debug"
+  assert.ok(!body.includes('<details class="debug"'));
 });
 
 test('productie: ?debug=1 → 404 (debug hard-off, genegeerd)', async () => {
@@ -54,7 +55,7 @@ test('staging zonder auth → 401 + X-Robots-Tag noindex', async () => {
 });
 
 test('staging met auth → 200, X-Robots-Tag noindex én meta-robots in head', async () => {
-  const res = await call('/diensten', STAGING, { authorization: BASIC });
+  const res = await call('/testimonials', STAGING, { authorization: BASIC });
   assert.equal(res.status, 200);
   assert.equal(res.headers.get('x-robots-tag'), 'noindex, nofollow');
   const body = await res.text();
@@ -67,7 +68,7 @@ test('staging: ?debug=1 met auth → 200 met ingeklapt <details>-debugblok onder
   const body = await res.text();
   assert.ok(body.includes('<details class="debug">'));
   assert.ok(body.trimEnd().endsWith('</html>'));
-  assert.ok(body.indexOf('<details') > body.indexOf('</main>'), 'debugblok staat onderaan, niet in hoofdcontent');
+  assert.ok(body.indexOf('<details class="debug"') > body.indexOf('</main>'), 'debugblok staat onderaan, niet in hoofdcontent');
 });
 
 test('staging: ?debug=1 zónder auth → 401 (debug zit achter authenticatie)', async () => {

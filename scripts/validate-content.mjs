@@ -19,7 +19,7 @@ let pages, tokens, schema;
 try { pages = readJson('basis-0/content/pages.json'); pass('pages.json is valide JSON'); }
 catch (e) { fail(`pages.json parsefout: ${e.message}`); process.exit(1); }
 try { tokens = readJson('basis-0/tokens/tokens.json'); pass('tokens.json is valide JSON'); }
-catch (e) { fail(`tokens.json parsefout: ${e.message}`); }
+catch (e) { fail(`tokens.json parsefaut: ${e.message}`); }
 try { schema = readJson('basis-0/content/pages.schema.json'); pass('pages.schema.json is valide JSON'); }
 catch (e) { fail(`pages.schema.json parsefout: ${e.message}`); process.exit(1); }
 
@@ -40,8 +40,16 @@ const required = {
   highlights: ['heading', 'items'],
   'page-header': ['heading', 'subheading'],
   'contact-block': ['heading', 'body'],
+  text: ['heading', 'body'],
+  list: ['heading', 'items'],
+  pricing: ['heading', 'items'],
+  faq: ['heading', 'items'],
 };
-const allowedSectionKeys = new Set(['type', 'heading', 'subheading', 'body', 'ctaKey', 'items']);
+const allowedSectionKeys = new Set(['type', 'heading', 'subheading', 'body', 'ctaKey', 'items', 'links']);
+// links (optioneel, alleen bedoeld voor contact-block): {label, href} met href-beperking
+const LINK_HREF = /^\/|https?:\/\/|mailto:|tel:/;
+// cta.href: interne route of direct contactkanaal — nooit externe URL's (die zitten in links)
+const CTA_HREF = /^\/|mailto:|tel:/;
 for (const p of pages.pages) {
   for (const f of ['id', 'slug', 'title', 'description', 'sections'])
     if (!(f in p)) fail(`pagina "${p.id ?? '?'}": verplicht veld "${f}" ontbreekt`);
@@ -55,11 +63,21 @@ for (const p of pages.pages) {
     for (const f of required[s.type]) if (!(f in s)) fail(`pagina "${p.id}": sectie "${s.type}" mist verplicht veld "${f}"`);
     for (const k of Object.keys(s)) if (!allowedSectionKeys.has(k)) fail(`pagina "${p.id}": sectie "${s.type}" heeft onbekend veld "${k}"`);
     if (s.ctaKey && !pages.cta[s.ctaKey]) fail(`pagina "${p.id}": ctaKey "${s.ctaKey}" bestaat niet in cta`);
+    for (const [k, c] of Object.entries(pages.cta))
+      if (typeof c?.href !== 'string' || !CTA_HREF.test(c.href))
+        fail(`cta "${k}": href "${c?.href}" voldoet niet aan het patroon ^(/|mailto:|tel:)`);
+    if (s.links !== undefined) {
+      if (!Array.isArray(s.links) || s.links.length === 0) fail(`pagina "${p.id}": sectie "${s.type}" — "links" moet een niet-lege array zijn`);
+      for (const l of s.links) {
+        if (!l || typeof l.label !== 'string' || !l.label.trim()) fail(`pagina "${p.id}": links-item mist "label"`);
+        if (typeof l?.href !== 'string' || !LINK_HREF.test(l.href)) fail(`pagina "${p.id}": links-item "${l?.label}" heeft een href die niet begint met /, http(s)://, mailto: of tel:`);
+      }
+    }
   }
 }
 pass(`sections[] gevalideerd (${allowedTypes.length} toegestane types: ${allowedTypes.join(', ')})`);
 
-// 4. nav↔pages-invariant: elke navigatie-slug heeft een pagina
+// 4. nav⎔pages-invariant: elke navigatie-slug heeft een pagina
 const slugs = new Set(pages.pages.map((p) => p.slug));
 for (const item of [...pages.navigation.header, ...pages.navigation.footer])
   if (!slugs.has(item.slug)) fail(`navigatie-slug "${item.slug}" heeft geen pagina in pages[]`);
