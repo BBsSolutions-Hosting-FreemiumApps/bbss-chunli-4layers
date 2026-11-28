@@ -1,0 +1,21 @@
+# CODEOWNERS — verplichte review voor kritieke paden
+# Laatste matchende regel geldt. Zie AGENTS.md (sectie 4, Afdwinging).
+#
+# Klantkopie: de benoemde approver-eigenaar is @BenjaminSmitBBsS (Ben Smit, BBs Solutions).
+# Overgenomen van agency-starter-4layers op 28-11-2026.
+
+# Bron van waarheid — Basis 0 (content, schema's, tokens, Figma-afspraken)
+/basis-0/                 @BenjaminSmitBBsS
+
+# Governance- en statusdocumenten (1-Live-regel, goedkeuringspad, log)
+/AGENTS.md                @BenjaminSmitBBsS
+/STATUS.md                @BenjaminSmitBBsS
+/CHANGELOG.md             @BenjaminSmitBBsS
+/README.md                @BenjaminSmitBBsS
+
+# CI, workflows, PR-template en dit CODEOWNERS-bestand zelf
+/.github/                 @BenjaminSmitBBsS
+/scripts/                 @BenjaminSmitBBsS
+
+# GitHub Pages-documentatie (enige gepubliceerde map op de Pages-site)
+/docs/                    @BenjaminSmitBBsS
